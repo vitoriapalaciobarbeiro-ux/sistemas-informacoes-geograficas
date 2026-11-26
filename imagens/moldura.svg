@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="Moldura de filete duplo com losangos vermelhos nos cantos">
+  <rect x="10" y="10" width="370" height="824" fill="none" stroke="rgb(138,119,87)" stroke-width="2"/>
+  <rect x="16" y="16" width="358" height="812" fill="none" stroke="rgb(138,119,87)" stroke-width="1"/>
+  <g fill="rgb(158,43,37)" stroke="rgb(43,34,24)" stroke-width="1">
+    <path d="M10 3L17 10L10 17L3 10Z"/>
+    <path d="M380 3L387 10L380 17L373 10Z"/>
+    <path d="M10 827L17 834L10 841L3 834Z"/>
+    <path d="M380 827L387 834L380 841L373 834Z"/>
+  </g>
+</svg>
